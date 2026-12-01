@@ -1,10 +1,28 @@
-def calculate_bill(shoes, dress, phone, smartwatch, speaker):
-    total=shoes+dress+phone+smartwatch+speaker
+
+def calculate_bill(shoes_price, smartphone_price, smartwatch_price, dress_price, bluetooth_price):
+    total = (
+        shoes_price
+        + smartphone_price
+        + smartwatch_price
+        + dress_price
+        + bluetooth_price
+    )
     return total
-shoes_price=float(input("Enter price of shoes: "))
-dress_price=float(input("Enter price of dress: "))
-phone_price=float(input("Enter price of phone: "))                  
-smartwatch_price=float(input("Enter price of smartwatch: "))
-speaker_price=float(input("Enter price of speaker: "))  
-total = calculate_bill(shoes_price, dress_price, phone_price, smartwatch_price, speaker_price)
-print("Total Bill: ", total)
+
+
+if __name__ == "__main__":
+    shoes_price = float(input("Enter price of shoes: "))
+    smartphone_price = float(input("Enter price of smartphone: "))
+    smartwatch_price = float(input("Enter price of smartwatch: "))
+    dress_price = float(input("Enter price of dress: "))
+    bluetooth_price = float(input("Enter price of bluetooth: "))
+
+    total = calculate_bill(
+        shoes_price,
+        smartphone_price,
+        smartwatch_price,
+        dress_price,
+        bluetooth_price
+    )
+
+    print("Total bill:", total)
